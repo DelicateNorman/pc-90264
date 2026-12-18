@@ -1,0 +1,4 @@
+excluded spin triples 31752 allowed with detuning 2 23562
+resonant integrals 1000 nonzero integrands 966 detected anisotropic weight x4^2 72
+nonresonant spatial control at 2,2,2: nonzero
+PASS
